@@ -2,13 +2,20 @@
 
 **Personal voice isolation for Windows microphones**
 
-MyMicMyRules uses a short sample of your voice to reduce other speakers picked up by the same microphone. It processes audio locally and works through a Windows audio effect on a supported physical microphone.
+MyMicMyRules uses a short sample of your voice to reduce other speakers picked up by the same microphone. It processes audio locally through a Windows audio effect on a supported physical microphone.
 
 [Releases](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases) · [Feedback](https://github.com/lastredrosebloom-wq/MyMicMyRules/issues)
 
 ## Downloads
 
-The first public build is in preparation. When a build is available, check its release notes for supported devices, installation instructions and known limitations. Download the installer under **Assets**. GitHub’s automatic source archives contain only the public documentation.
+[**Preview 1 — инструкция по установке и удалению на русском**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.1)
+
+This test build requires Windows 11 x64 build 26300 or later, one Microsoft LifeCam HD-3000 and administrator rights. Start installation before **24 December 2026, 18:45 UTC**. Keep the installer for removal. A clean installation has not yet been verified.
+
+> [!WARNING]
+> The installer is unsigned. It temporarily adds a local driver test certificate to the machine's Root and TrustedPublisher stores, removes trust after driver installation and restarts Windows Audio. Interrupted setup may leave trust in place. Run the same installer again and choose REMOVE for recovery. Do not disable Windows security.
+
+Read the release notes before downloading the EXE under **Assets**. GitHub’s automatic source archives contain only the public documentation.
 
 ## What to test
 
