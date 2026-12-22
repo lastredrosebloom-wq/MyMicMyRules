@@ -8,12 +8,14 @@ MyMicMyRules uses a short sample of your voice to reduce other speakers picked u
 
 ## Downloads
 
-[**Preview 1 — инструкция по установке и удалению на русском**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.1)
+[**Preview 2 — проверка микрофона, установка и удаление на русском**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.2)
 
-This test build requires Windows 11 x64 build 26300 or later, one Microsoft LifeCam HD-3000 and administrator rights. Start installation before **24 December 2026, 18:45 UTC**. Keep the installer for removal. A clean installation has not yet been verified.
+Select your preferred microphone as the default Windows input before setup. Preview 2 removes the LifeCam requirement. Use the installer’s `--check` option to check the input format without installing a driver. A format match does not guarantee that your audio driver will support the effect. The installer configures one input. Compatibility with other physical microphones and a clean install remain unverified.
+
+Windows 11 x64 build 26100 or later is required. Start installation before **24 December 2026, 19:17 UTC**. Keep the installer for removal. If you already installed [Preview 1](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.1), use its original installer to remove it first.
 
 > [!WARNING]
-> The installer is unsigned. It temporarily adds a local driver test certificate to the machine's Root and TrustedPublisher stores, removes trust after driver installation and restarts Windows Audio. Interrupted setup may leave trust in place. Run the same installer again and choose REMOVE for recovery. Do not disable Windows security.
+> The installer is unsigned. Installation requires administrator rights. It temporarily adds a local driver test certificate to the machine's Root and TrustedPublisher stores, removes trust after driver installation and restarts Windows Audio. Interrupted setup may leave trust in place. Run the same installer again and choose REMOVE for recovery. Do not disable Windows security.
 
 Read the release notes before downloading the EXE under **Assets**. GitHub’s automatic source archives contain only the public documentation.
 
@@ -25,6 +27,6 @@ Voice isolation can make mistakes. Do not rely on it to verify identity or keep 
 
 ## Feedback
 
-Please include the app version, Windows version, microphone model, calling app and what you heard. Issues are public. Keep personal recordings, voice profiles and private logs out of reports.
+Please include the app version, Windows version, microphone type, audio format, calling app and what you heard. Issues are public. Keep personal recordings, voice profiles and private logs out of reports.
 
 This repository hosts release information and feedback. The application source code is private.
