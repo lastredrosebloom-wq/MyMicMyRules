@@ -8,20 +8,30 @@ MyMicMyRules uses a short sample of your voice to reduce other speakers picked u
 
 ## Downloads
 
-[**Preview 5 — графическая установка, удаление и диагностика на русском**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.5)
+[**Preview 7 — автоматический запуск и пошаговая настройка голоса**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.7)
 
-Choose a default microphone in Windows, then open the EXE from **Assets**. Preview 5 checks the input automatically. Review the device and the test certificate warning before clicking **Установить**. If setup fails, click **Копировать отчёт** and review the report for personal information before sharing it.
+Choose a default microphone in Windows, then open the EXE from **Assets**. Preview 7 checks the input automatically. Review the device and the test certificate warning before clicking **Установить**. If setup fails, click **Копировать отчёт** and review the report for personal information before sharing it.
 
 Windows 11 x64 build 26100 or later is required. Setup configures one input. Four-channel input at 48 kHz with 10 ms packets is experimental. A compatible format does not guarantee that Windows will offer the effect. Installation and removal on a clean PC still need testing.
 
 > [!WARNING]
-> The installer is unsigned. Administrator rights are required for installation. Setup temporarily adds a test certificate to the machine's Root and TrustedPublisher stores, removes trust after driver installation and restarts Windows Audio. Interrupted setup may leave trust in place. Reopen the installer for recovery. Do not disable Windows security. Start installation before **22 March 2027, 19:53 UTC**.
+> The installer is unsigned. Administrator rights are required for installation. Setup temporarily adds a test certificate to the machine's Root and TrustedPublisher stores, removes trust after driver installation and restarts Windows Audio. Interrupted setup may leave trust in place. Reopen the installer for recovery. Do not disable Windows security. Start installation before **22 March 2027, 20:29 UTC**.
 
-### Uninstall
+### Set up your voice
 
-Restore the original audio enhancement and exit the app from the tray. For Preview 5, use **Settings → Apps → Installed apps → MyMicMyRules Preview 5 → Uninstall**. Voice profiles are preserved.
+The app opens automatically after installation. To reopen the wizard, choose **MyMicMyRules Preview** from Start.
 
-For Preview 1–4, use the matching installer from [Releases](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases) to remove the previous version before installing Preview 5. If the previous setup rolled back successfully, no removal is needed.
+1. Check your default microphone. Keep an existing profile or continue to the recording step.
+2. Click **Начать запись** and speak for eight seconds in a quiet room. You can also import a WAV, MP3 or FLAC file.
+3. Click **Параметры звука** and select your input. Note the original Audio enhancements setting, choose **MyMicMyRules**, then return to the wizard and click **Готово**. Test your microphone.
+
+Keep the app running in the system tray. Without a running app and a voice profile, the selected effect may produce silence. To launch at sign-in, right-click the tray icon and choose **Start with Windows**.
+
+### Uninstall or upgrade
+
+Restore the original audio enhancement and exit the app from the tray. Before upgrading from Preview 5 or later, use **Settings → Apps → Installed apps → MyMicMyRules Preview → Uninstall**. Voice profiles are preserved.
+
+For Preview 1–4, use the matching installer from [Releases](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases) to remove the previous version before installing Preview 7. If the previous setup rolled back successfully, no removal is needed.
 
 GitHub's automatic source archives contain only the public documentation.
 
