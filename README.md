@@ -8,9 +8,9 @@ MyMicMyRules uses a short sample of your voice to reduce other speakers picked u
 
 ## Downloads
 
-[**Скачать Preview 9 для Windows x64**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/download/v0.1.0-preview.9/MyMicMyRules-0.1.0-preview.9-win-x64.exe) · [Установка и диагностика](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.9)
+[**Скачать Preview 10 для Windows x64**](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/download/v0.1.0-preview.10/MyMicMyRules-0.1.0-preview.10-win-x64.exe) · [Установка и диагностика](https://github.com/lastredrosebloom-wq/MyMicMyRules/releases/tag/v0.1.0-preview.10)
 
-Choose a default microphone in Windows, then run the downloaded EXE. Preview 9 checks the input automatically. Review the device and the test certificate warning before clicking **Установить**. If setup fails, click **Копировать отчёт** and review the report for personal information before sharing it.
+Choose a default microphone in Windows, then run the downloaded EXE. Preview 10 checks the input automatically. Review the device and the test certificate warning before clicking **Установить**. If setup fails, click **Копировать отчёт** and review the report for personal information before sharing it.
 
 Windows 11 x64 build 26100 or later is required. Setup configures one input. Four-channel input at 48 kHz with 10 ms packets is experimental. A compatible format does not guarantee that Windows will offer the effect. Installation and removal on a clean PC still need testing.
 
@@ -37,7 +37,7 @@ GitHub's automatic source archives contain only the public documentation.
 
 ### Diagnostics
 
-Preview 9 includes both tools. Right-click the tray icon and choose **Проверить микрофон…** or **Проверить ускорители…**. The app tries NPU, GPU and then CPU. To report silence, record 10–15 seconds of speech, stop recording and choose **Сохранить диагностику…** before exiting. Review the text before sharing.
+Preview 10 includes both tools. Right-click the tray icon and choose **Проверить микрофон…** or **Проверить ускорители…**. If no suitable NPU is available, the app compares CPU and GPU performance when preparing your voice profile. The saved report shows the timings, the selected device and AVX-512 and NPU checks. To report silence, record 15–30 seconds of speech, stop recording and choose **Сохранить диагностику…** before exiting. Review the text before sharing.
 
 ## What to test
 
